@@ -1,7 +1,6 @@
 # Data Analysis Projects
 
-This folder contains two separate analyses: a synthetic SaaS churn workflow (EDA →
-clustering) and a K-Means clustering notebook on a real social media sentiment dataset.
+This folder contains K-Means clustering notebook on a real social media sentiment dataset.
 
 ---
 
