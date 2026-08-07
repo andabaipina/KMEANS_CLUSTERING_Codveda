@@ -1,6 +1,6 @@
 # Data Analysis Projects
 
-This folder contains K-Means clustering notebook on a real social media sentiment dataset.
+This analysis contains K-Means clustering notebook on a real social media sentiment dataset.
 
 ---
 
